@@ -1,0 +1,3 @@
+# restore.py 還原出來的檔案
+*.h5
+*.h5.tmp
